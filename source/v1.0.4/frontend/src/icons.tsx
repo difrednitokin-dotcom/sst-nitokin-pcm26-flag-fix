@@ -1,0 +1,13 @@
+import React from 'react';
+const p=(d:string)=><path d={d}/>;
+const paths:any={
+Flag:p('M4 22V4m0 1c5-5 10 5 15 0v12c-5 5-10-5-15 0'),
+GripVertical:<>{[9,15].flatMap(x=>[5,12,19].map(y=><circle key={x+','+y} cx={x} cy={y} r="1"/>))}</>,
+Minus:p('M5 12h14'), X:p('m18 6-12 12M6 6l12 12'), Moon:p('M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6.5 6.5 0 0 0 8.268 8.268c.344-.215.826-.004.803.401'),
+Sun:<><circle cx="12" cy="12" r="4"/>{p('M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42')}</>,
+Folder:p('M20 20H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h4l2 2h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2Z'), FolderOpen:p('M6 20h13a2 2 0 0 0 1.9-1.4l2-6.1A2 2 0 0 0 21 10H7a2 2 0 0 0-1.9 1.4L3 18m0 0V6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v2M3 18a2 2 0 0 0 2 2h1'),
+RefreshCw:p('M20 7v5h-5M4 17v-5h5m-4.1-3a8 8 0 0 1 13.2-3L20 12M4 12l1.9 6A8 8 0 0 0 19.1 15'), ShieldCheck:p('M12 22S3 18 3 10V5l9-3 9 3v5c0 8-9 12-9 12Zm-3-10 2 2 4-4'),
+ArrowRight:p('M5 12h14m-7-7 7 7-7 7'), CheckCircle2:<><circle cx="12" cy="12" r="10"/>{p('m9 12 2 2 4-4')}</>, RotateCcw:p('M3 12a9 9 0 1 1 9 9M3 12V4m0 8h8'), ShieldAlert:p('M12 22S3 18 3 10V5l9-3 9 3v5c0 8-9 12-9 12ZM12 8v4m0 4h.01'),
+ChevronDown:p('m6 9 6 6 6-6'), ChevronUp:p('m6 15 6-6 6 6'), Github:p('M9 19c-4.3 1.3-4.3-2.5-6-3m12 6v-3.5a3 3 0 0 0-.8-2.3c2.7-.3 5.5-1.3 5.5-6a4.7 4.7 0 0 0-1.3-3.3 4.4 4.4 0 0 0-.1-3.3s-1-.3-3.4 1.3a11.5 11.5 0 0 0-6 0C6.5 3.3 5.5 3.6 5.5 3.6a4.4 4.4 0 0 0-.1 3.3A4.7 4.7 0 0 0 4.1 10.2c0 4.7 2.8 5.7 5.5 6a3 3 0 0 0-.8 2.3V22'), Globe:<><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/>{p('M2 12h20')}</>, HelpCircle:<><circle cx="12" cy="12" r="10"/>{p('M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3m.1 4h.01')}</>, Send:p('m22 2-7 20-4-9-9-4 20-7ZM22 2 11 13'), Terminal:p('m4 6 6 6-6 6m8 0h8')};
+const icon=(name:string)=>(props:any)=><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>{paths[name]}</svg>;
+export const Flag=icon('Flag'),GripVertical=icon('GripVertical'),Minus=icon('Minus'),Moon=icon('Moon'),Sun=icon('Sun'),X=icon('X'),Folder=icon('Folder'),FolderOpen=icon('FolderOpen'),RefreshCw=icon('RefreshCw'),ShieldCheck=icon('ShieldCheck'),ArrowRight=icon('ArrowRight'),CheckCircle2=icon('CheckCircle2'),RotateCcw=icon('RotateCcw'),ShieldAlert=icon('ShieldAlert'),ChevronDown=icon('ChevronDown'),ChevronUp=icon('ChevronUp'),Github=icon('Github'),Globe=icon('Globe'),HelpCircle=icon('HelpCircle'),Send=icon('Send'),Terminal=icon('Terminal');

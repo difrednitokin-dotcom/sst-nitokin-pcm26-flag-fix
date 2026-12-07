@@ -1,0 +1,51 @@
+=== RUN   TestPatch
+--- PASS: TestPatch (0.00s)
+=== RUN   TestFailClosed
+=== RUN   TestFailClosed/overlap
+=== RUN   TestFailClosed/noRussia
+=== RUN   TestFailClosed/format
+=== RUN   TestFailClosed/bulk
+=== RUN   TestFailClosed/dims
+--- PASS: TestFailClosed (0.00s)
+    --- PASS: TestFailClosed/overlap (0.00s)
+    --- PASS: TestFailClosed/noRussia (0.00s)
+    --- PASS: TestFailClosed/format (0.00s)
+    --- PASS: TestFailClosed/bulk (0.00s)
+    --- PASS: TestFailClosed/dims (0.00s)
+=== RUN   TestPAKRoundtripAndInstall
+--- PASS: TestPAKRoundtripAndInstall (0.01s)
+=== RUN   TestRealTextureStructure
+=== RUN   TestRealTextureStructure/img-flag-danish
+    core_test.go:149: optional local fixtures
+=== RUN   TestRealTextureStructure/fonts_sma
+    core_test.go:149: optional local fixtures
+--- PASS: TestRealTextureStructure (0.00s)
+    --- SKIP: TestRealTextureStructure/img-flag-danish (0.00s)
+    --- SKIP: TestRealTextureStructure/fonts_sma (0.00s)
+=== RUN   TestCacheVerifiedDecoder
+--- PASS: TestCacheVerifiedDecoder (0.00s)
+=== RUN   TestEmbeddedDecoder
+--- PASS: TestEmbeddedDecoder (0.00s)
+=== RUN   TestUserReport
+    real_report_test.go:72: all_sma: Russia 1067,886 22x16, 242 pixels changed, all other bytes identical
+    real_report_test.go:72: all_nor: Russia 1502,903 22x16, 242 pixels changed, all other bytes identical
+    real_report_test.go:72: all_big: Russia 361,1454 22x16, 242 pixels changed, all other bytes identical
+    real_report_test.go:72: all_4k: Russia 1873,1548 22x16, 242 pixels changed, all other bytes identical
+    real_report_test.go:91: created PAK, verified eight entries: pakchunk109-PCM26NITOKINRussianFlag_P.pak
+    real_report_test.go:99: install and uninstall passed on reconstructed PAK using real user assets
+--- PASS: TestUserReport (3.22s)
+=== RUN   TestUIReadinessRetries
+--- PASS: TestUIReadinessRetries (0.20s)
+=== RUN   TestEmbeddedInterfaceRoute
+--- PASS: TestEmbeddedInterfaceRoute (0.00s)
+=== RUN   TestVersionDetection
+--- PASS: TestVersionDetection (0.00s)
+PASS
+ok  	nitokin/pcm26flagfix	3.454s
+
+Windows x64 GUI cross-build: PASS. Windows test executable cross-compilation: PASS (not executed).
+JavaScript syntax: PASS.
+PE icon resource: 9 sizes, group 101.
+Native shell unchanged except window icon; Windows icon rendering and PowerShell download/build script not executed in this Linux environment.
+Byte-for-byte verification of every RT_ICON and RT_GROUP_ICON entry against source ICO: PASS.
+PAK and Oodle source files unchanged from v1.0.3: PASS.
