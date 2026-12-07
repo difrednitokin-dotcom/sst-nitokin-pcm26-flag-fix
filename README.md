@@ -6,4 +6,4 @@ v1.0.4. Восстановление российского флага в чет
 
 Source and build scripts: [source/v1.0.4](source/v1.0.4).
 
-[Releases](../../releases) | [Project website](https://difrednitokin-dotcom.github.io/nitokin-pcm26/)
+[Releases](../../releases) | [Project website](https://nitokin-pcm26.pages.dev/)
